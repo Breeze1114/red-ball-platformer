@@ -1,0 +1,9 @@
+node_modules
+dist
+assets/art/_raw
+assets/art/backdrop-meadow.png
+assets/art/hero-ball.png
+assets/art/terrain-*.png
+docs
+tests
+.env*

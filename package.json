@@ -1,0 +1,21 @@
+{
+  "name": "red-ball-platformer",
+  "version": "1.0.0",
+  "description": "A 12-level rolling physics platformer built with Phaser 4 & Matter.js (蹦球大冒险)",
+  "license": "MIT",
+  "homepage": "https://redball.26122510.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Breeze1114/red-ball-platformer.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "phaser": "^4.2.1"
+  }
+}

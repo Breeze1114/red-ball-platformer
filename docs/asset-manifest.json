@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "file": "assets/art/meadow/bg-far.webp",
+      "theme": "meadow",
+      "layer": "bg-far",
+      "dimensions": "2048x1024",
+      "alpha": false,
+      "sizeKb": 100.3,
+      "generator": "Nano Banana (image-generator subagent)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/meadow.md section 1 (hand-painted gouache early-summer sky, cumulus clouds, pale distant blue-green mountains and faint castle silhouette, misty bottom 25%, horizontally tileable, no text/characters/black outlines/neon).",
+      "modifications": [
+        "2026-12-28: Scaled to 2288x1024 and applied 240px cosine horizontal cross-fade loop to exact 2048x1024 RGB WebP (q=84) via scripts/rebuild_art_tiles.py."
+      ]
+    },
+    {
+      "file": "assets/art/meadow/bg-mid.webp",
+      "theme": "meadow",
+      "layer": "bg-mid",
+      "dimensions": "2048x768",
+      "alpha": true,
+      "sizeKb": 137.7,
+      "generator": "Nano Banana (image-generator subagent)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/meadow.md section 2 (gouache sunlit rolling hills, deciduous trees, conifers, small distant cottages, isolated on solid white above and fading to white below).",
+      "modifications": [
+        "2026-12-28: Outer watercolor white-matte extraction with un-premultiplication, soft bottom cosine fade, atmospheric contrast/saturation tuning with 20% pale haze blend, 220px horizontal cross-fade loop to 2048x768 RGBA WebP (q=84)."
+      ]
+    },
+    {
+      "file": "assets/art/meadow/terrain-cap.webp",
+      "theme": "meadow",
+      "layer": "terrain-cap",
+      "dimensions": "1024x128",
+      "alpha": true,
+      "sizeKb": 48.7,
+      "generator": "Google Gemini web (Create image, signed-in Pro session)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/meadow.md (hand-painted gouache meadow grass cap strip, olive-yellow sunlit tips, cool blue-green base, clovers and sparse tiny yellow/blue wildflowers, flat bottom, solid white above).",
+      "modifications": [
+        "2026-12-28: Extracted unobstructed lightbox capture into assets/art/_raw/meadow/terrain-cap-gemini.png, watercolor white-matte extraction, +8% sat/+7% con, 96px horizontal cross-fade loop, periodic bottom fringe shading to 1024x128 RGBA WebP (q=88)."
+      ]
+    },
+    {
+      "file": "assets/art/meadow/terrain-body.webp",
+      "theme": "meadow",
+      "layer": "terrain-body",
+      "dimensions": "512x512",
+      "alpha": false,
+      "sizeKb": 79.8,
+      "generator": "Nano Banana (image-generator subagent)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/meadow.md section 3 (4-way seamless gouache meadow earth and subsoil cross-section with rounded pebbles and fine rootlets).",
+      "modifications": [
+        "2026-12-28: 88px horizontal and vertical cosine cross-fade loops to 512x512 RGB WebP (q=86) with +6% contrast."
+      ]
+    },
+    {
+      "file": "assets/art/ice/bg-far.webp",
+      "theme": "ice",
+      "layer": "bg-far",
+      "dimensions": "2048x1024",
+      "alpha": false,
+      "sizeKb": 103.1,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/ice.md section 1 (winter dawn sky, warm pale-gold sunlit clouds, distant pale blue snow peaks, misty bottom 25%).",
+      "modifications": [
+        "2026-12-28: Scaled from 2688x1512 JPEG, 240px horizontal cross-fade loop to 2048x1024 RGB WebP (q=84); 3x1 seam MAE=1.82."
+      ]
+    },
+    {
+      "file": "assets/art/ice/bg-mid.webp",
+      "theme": "ice",
+      "layer": "bg-mid",
+      "dimensions": "2048x768",
+      "alpha": true,
+      "sizeKb": 165.0,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/ice.md section 2 (rolling snowy hills, snow-laden spruce/fir groves, pale-gold dawn tips, cool blue shadows, pure white isolation).",
+      "modifications": [
+        "2026-12-28: Strict snow-protecting outer white-matte cutout (threshold 247, spread 12), bottom cosine fade, 220px horizontal cross-fade loop to 2048x768 RGBA WebP (q=84); 3x1 verified.",
+        "2026-12-28: Applied unified theme-colored aerial perspective haze (reduced saturation & contrast) to align midground value hierarchy with meadow baseline."
+      ]
+    },
+    {
+      "file": "assets/art/ice/terrain-cap.webp",
+      "theme": "ice",
+      "layer": "terrain-cap",
+      "dimensions": "1024x128",
+      "alpha": true,
+      "sizeKb": 57.5,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/ice.md section 3 (thick painted snow crust with creamy sunlit ridge, cool blue shadows, small icicles along bottom, pure white above).",
+      "modifications": [
+        "2026-12-28: Outer white-matte cutout preserving painted icicles (crop y=744..1270), +6% sat/+8% con, 96px horizontal cross-fade loop to 1024x128 RGBA WebP (q=88); 3x1 seam MAE=4.00."
+      ]
+    },
+    {
+      "file": "assets/art/ice/terrain-body.webp",
+      "theme": "ice",
+      "layer": "terrain-body",
+      "dimensions": "512x512",
+      "alpha": false,
+      "sizeKb": 79.8,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/ice.md section 4 (4-way seamless glacial rock and frozen ice strata, slate-blue rock, pale ice veins).",
+      "modifications": [
+        "2026-12-28: 88px horizontal and vertical cross-fade loops to 512x512 RGB WebP (q=86) with +6% contrast; 3x3 verified."
+      ]
+    },
+    {
+      "file": "assets/art/underwater/bg-far.webp",
+      "theme": "underwater",
+      "layer": "bg-far",
+      "dimensions": "2048x1024",
+      "alpha": false,
+      "sizeKb": 81.6,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/underwater.md section 1 (sunlit shallow sea translucent turquoise water, diagonal golden sunbeams, distant teal-blue reefs).",
+      "modifications": [
+        "2026-12-28: Scaled from 2688x1512 JPEG, 240px horizontal cross-fade loop to 2048x1024 RGB WebP (q=84); 3x1 seam MAE=1.96."
+      ]
+    },
+    {
+      "file": "assets/art/underwater/bg-mid.webp",
+      "theme": "underwater",
+      "layer": "bg-mid",
+      "dimensions": "2048x768",
+      "alpha": true,
+      "sizeKb": 179.6,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/underwater.md section 2 (ancient barnacle-crusted stone pillars, mossy kelp forest, gentle reef mounds, pure white isolation).",
+      "modifications": [
+        "2026-12-28: Outer white-matte cutout, bottom cosine fade, 220px horizontal cross-fade loop to 2048x768 RGBA WebP (q=84); 3x1 verified.",
+        "2026-12-28: Applied unified theme-colored aerial perspective haze (reduced saturation & contrast) to align midground value hierarchy with meadow baseline."
+      ]
+    },
+    {
+      "file": "assets/art/underwater/terrain-cap.webp",
+      "theme": "underwater",
+      "layer": "terrain-cap",
+      "dimensions": "1024x128",
+      "alpha": true,
+      "sizeKb": 57.8,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/underwater.md section 3 (painted sea moss and small muted coral sprigs cap strip, pure white above).",
+      "modifications": [
+        "2026-12-28: Outer white-matte cutout removing bottom white margin (crop y=643..1046), +6% sat/+6% con, 96px horizontal cross-fade loop, periodic bottom fringe to 1024x128 RGBA WebP (q=88); 3x1 verified."
+      ]
+    },
+    {
+      "file": "assets/art/underwater/terrain-body.webp",
+      "theme": "underwater",
+      "layer": "terrain-body",
+      "dimensions": "512x512",
+      "alpha": false,
+      "sizeKb": 79.7,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/underwater.md section 4 (4-way seamless wet coastal reef rock and sunken ancient stone masonry).",
+      "modifications": [
+        "2026-12-28: 88px horizontal and vertical cross-fade loops to 512x512 RGB WebP (q=86) with +6% contrast; 3x3 verified."
+      ]
+    },
+    {
+      "file": "assets/art/volcano/bg-far.webp",
+      "theme": "volcano",
+      "layer": "bg-far",
+      "dimensions": "2048x1024",
+      "alpha": false,
+      "sizeKb": 104.2,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/volcano.md section 1 (smoky dusty-violet dusk sky, billowing ash clouds, distant smoking volcano silhouette, no bright red/orange sky).",
+      "modifications": [
+        "2026-12-28: Scaled from 2816x1408 JPEG, 240px horizontal cross-fade loop to 2048x1024 RGB WebP (q=84); 3x1 seam MAE=2.11."
+      ]
+    },
+    {
+      "file": "assets/art/volcano/bg-mid.webp",
+      "theme": "volcano",
+      "layer": "bg-mid",
+      "dimensions": "2048x768",
+      "alpha": true,
+      "sizeKb": 86.4,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/volcano.md section 2 (smoky gray-violet volcanic ash hills, weathered outcrops, gnarled charred dead trees, pure white isolation).",
+      "modifications": [
+        "2026-12-28: Outer white-matte cutout, bottom cosine fade, 220px horizontal cross-fade loop to 2048x768 RGBA WebP (q=84); 3x1 seam MAE=6.37.",
+        "2026-12-28: Applied unified theme-colored aerial perspective haze (reduced saturation & contrast) to align midground value hierarchy with meadow baseline."
+      ]
+    },
+    {
+      "file": "assets/art/volcano/terrain-cap.webp",
+      "theme": "volcano",
+      "layer": "terrain-cap",
+      "dimensions": "1024x128",
+      "alpha": true,
+      "sizeKb": 44.0,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/volcano.md section 3 (dark matte charcoal basalt slabs cap with subtle hairline amber crack glow, pure white above).",
+      "modifications": [
+        "2026-12-28: Outer white-matte cutout from 5632x704 strip (crop y=320..704), +3% sat/+8% con, 96px horizontal cross-fade loop to 1024x128 RGBA WebP (q=88); 3x1 verified."
+      ]
+    },
+    {
+      "file": "assets/art/volcano/terrain-body.webp",
+      "theme": "volcano",
+      "layer": "terrain-body",
+      "dimensions": "512x512",
+      "alpha": false,
+      "sizeKb": 65.3,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/volcano.md section 4 (4-way seamless dark volcanic basalt strata, muted ash-gray highlights, restrained dark ochre seams).",
+      "modifications": [
+        "2026-12-28: 88px horizontal and vertical cross-fade loops to 512x512 RGB WebP (q=86) with +6% contrast; 3x3 verified."
+      ]
+    },
+    {
+      "file": "assets/art/moon/bg-far.webp",
+      "theme": "moon",
+      "layer": "bg-far",
+      "dimensions": "2048x1024",
+      "alpha": false,
+      "sizeKb": 195.3,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/moon.md section 1 (poetic hand-painted indigo-violet night sky, painted stars, large serene blue-silver planet, distant slate lunar ridges, no sci-fi).",
+      "modifications": [
+        "2026-12-28: Scaled from 2688x1512 JPEG, 240px horizontal cross-fade loop to 2048x1024 RGB WebP (q=84); 3x1 seam MAE=3.44."
+      ]
+    },
+    {
+      "file": "assets/art/moon/bg-mid.webp",
+      "theme": "moon",
+      "layer": "bg-mid",
+      "dimensions": "2048x768",
+      "alpha": true,
+      "sizeKb": 88.7,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/moon.md section 2 (soft rounded silver-gray lunar hills and crater rims, cool dusty-indigo shadows, pure white isolation, no sci-fi).",
+      "modifications": [
+        "2026-12-28: Outer white-matte cutout, bottom cosine fade, 220px horizontal cross-fade loop to 2048x768 RGBA WebP (q=84); 3x1 seam MAE=5.33.",
+        "2026-12-28: Applied unified theme-colored aerial perspective haze (reduced saturation & contrast) to align midground value hierarchy with meadow baseline."
+      ]
+    },
+    {
+      "file": "assets/art/moon/terrain-cap.webp",
+      "theme": "moon",
+      "layer": "terrain-cap",
+      "dimensions": "1024x128",
+      "alpha": true,
+      "sizeKb": 31.2,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/moon.md section 3 (silver-gray lunar regolith cap with tiny pebbles, soft pearly upper-left edge, pure white above, no metal trim).",
+      "modifications": [
+        "2026-12-28: Outer white-matte cutout (crop y=716..1112), +4% sat/+8% con, 96px horizontal cross-fade loop, periodic bottom fringe to 1024x128 RGBA WebP (q=88); 3x1 seam MAE=4.23."
+      ]
+    },
+    {
+      "file": "assets/art/moon/terrain-body.webp",
+      "theme": "moon",
+      "layer": "terrain-body",
+      "dimensions": "512x512",
+      "alpha": false,
+      "sizeKb": 73.3,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/moon.md section 4 (4-way seamless matte silver-gray lunar rock and regolith cross-section, no sci-fi panels).",
+      "modifications": [
+        "2026-12-28: 88px horizontal and vertical cross-fade loops to 512x512 RGB WebP (q=86) with +6% contrast; 3x3 verified."
+      ]
+    },
+    {
+      "file": "assets/art/sky/bg-far.webp",
+      "theme": "sky",
+      "layer": "bg-far",
+      "dimensions": "2048x1024",
+      "alpha": false,
+      "sizeKb": 145.8,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/sky.md section 1 (towering sunlit golden cumulonimbus cloud mountains in clear azure afternoon sky, soft receding cloud sea).",
+      "modifications": [
+        "2026-12-28: Scaled from 2688x1512 JPEG, 240px horizontal cross-fade loop to 2048x1024 RGB WebP (q=84); 3x1 seam MAE=2.37."
+      ]
+    },
+    {
+      "file": "assets/art/sky/bg-mid.webp",
+      "theme": "sky",
+      "layer": "bg-mid",
+      "dimensions": "2048x768",
+      "alpha": true,
+      "sizeKb": 161.3,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/sky.md section 2 (original weathered limestone floating islets and mossy stone archways draped in vines, pure white isolation).",
+      "modifications": [
+        "2026-12-28: Outer white-matte cutout preserving tapered rock bottoms (10% gentle bottom fade), 200px horizontal cross-fade loop to 2048x768 RGBA WebP (q=84); 3x1 seam MAE=6.83.",
+        "2026-12-28: Applied unified theme-colored aerial perspective haze (reduced saturation & contrast) to align midground value hierarchy with meadow baseline."
+      ]
+    },
+    {
+      "file": "assets/art/sky/terrain-cap.webp",
+      "theme": "sky",
+      "layer": "terrain-cap",
+      "dimensions": "1024x128",
+      "alpha": true,
+      "sizeKb": 46.9,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/sky.md section 3 (weathered warm limestone flagstones topped with golden-olive moss tufts, pure white above).",
+      "modifications": [
+        "2026-12-28: Outer white-matte cutout (crop y=804..1246), +5% sat/+8% con, 96px horizontal cross-fade loop to 1024x128 RGBA WebP (q=88); 3x1 seam MAE=4.60."
+      ]
+    },
+    {
+      "file": "assets/art/sky/terrain-body.webp",
+      "theme": "sky",
+      "layer": "terrain-body",
+      "dimensions": "512x512",
+      "alpha": false,
+      "sizeKb": 85.7,
+      "generator": "User-generated with Google Gemini web using meadow baseline refs (assets/art/_raw/meadow-refs/)",
+      "date": "2026-12-28",
+      "prompt": "See docs/art-prompts/sky.md section 4 (4-way seamless weathered warm travertine and mossy limestone masonry, rich mid-tone contrast).",
+      "modifications": [
+        "2026-12-28: 88px horizontal and vertical cross-fade loops to 512x512 RGB WebP (q=86) with +6% contrast; 3x3 verified."
+      ]
+    }
+  ]
+}

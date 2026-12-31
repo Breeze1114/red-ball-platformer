@@ -1,0 +1,25 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Local environment & Vercel linkage
+.env
+.env.*
+.vercel/
+
+# Temporary files & Python caches
+.tmp/
+__pycache__/
+*.py[cod]
+
+# Raw source art, deprecated root PNGs & large QA verification screenshots
+assets/art/_raw/
+assets/art/backdrop-meadow.png
+assets/art/hero-ball.png
+assets/art/terrain-*.png
+docs/screens-before/
+docs/screens-after/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
