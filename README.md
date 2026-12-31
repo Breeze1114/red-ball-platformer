@@ -1,124 +1,126 @@
 <div align="center">
-  <img src="./assets/art/illustrations/title-logo-emblem.webp" alt="蹦球大冒险 Red Ball Platformer" width="460" />
+  <img src="./assets/art/illustrations/title-logo-emblem.webp" alt="Red Ball Platformer" width="460" />
 
-  # 蹦球大冒险 · Red Ball Platformer
+  # Red Ball Platformer · 蹦球大冒险
 
-  一款基于 **Phaser 4** 与 **Matter.js** 打造的 12 关横版滚动物理平台跳跃游戏。
+  A 12-level rolling physics platformer built with **Phaser 4** & **Matter.js**.
 
-  [在线试玩 (Vercel)](https://redball.26122510.xyz) · [操作说明](#操作说明) · [本地运行](#本地运行与开发) · [开源协议](#版权与开源协议)
+  **English** | [简体中文](./README.zh-CN.md)
+
+  [Play Online (Vercel)](https://redball.26122510.xyz) · [Controls](#controls) · [Local Development](#local-development) · [License & Credits](#license--credits)
 </div>
 
 ---
 
 <div align="center">
-  <img src="./assets/art/illustrations/world-map.webp" alt="世界地图预览" width="760" />
+  <img src="./assets/art/illustrations/world-map.webp" alt="World Map Preview" width="760" />
 </div>
 
-## 游戏特色
+## Features
 
-- **12 个主题关卡 × 6 大生态世界**：涵盖晴空草原、凛冬冰川、幽蓝深海、赤焰熔岩、月面星站与苍穹神殿，并包含 3 场机制各异的 Boss 战。
-- **三球形态实时切换**：
-  - **肉球（`1`）**：默认均衡形态，滚跳灵活、弹跳干脆。
-  - **气球（`2`）**：轻盈低重力，适合浮空滑翔与乘上升气流穿越高空。
-  - **铁球（`3`）**：重甲形态，**免疫尖刺伤害**，并可在空中按 `↓ / S` 发动重砸击碎裂纹砖块。
-- **精细调校的平台跳跃手感**：固定 60 Hz 物理步进与渲染插值、土狼时间（Coyote Time）、跳跃预输入缓冲（Jump Buffer）、可变跳跃高度与果冻弹性形变反馈。
-- **丰富的物理机关**：斜坡冲刺、弹簧、弹跳垫、可推木箱与压感机关门、移动浮台、易碎桥、跷跷板、风车与尖刺摆锤、巨型滚石、炸药箱、传送门、水下浮力与风洞区域。
-- **完整的局外与视听体验**：绘本开场剧情、大地图选关、星星收集解锁 **8 款手绘装扮**、通关奖牌评分、Web Audio 程序化合成配乐与音效，同时支持桌面键盘与移动端虚拟触控。
+- **12 Hand-Crafted Levels across 6 Biomes**: Meadow, Glacier, Deep Sea, Volcano, Moon Station, and Sky Citadel, culminating in **3 distinct Boss encounters**.
+- **3 Playable Ball Forms (Switchable On the Fly)**:
+  - **Flesh Ball (`1`)**: Balanced all-rounder with snappy rolling momentum and responsive bounces.
+  - **Balloon Ball (`2`)**: Ultra-light low-gravity form built for gliding and riding updraft wind zones.
+  - **Iron Ball (`3`)**: Heavy armored form — **immune to spikes** and capable of an airborne **Ground Pound** (`S / ↓`) to smash cracked blocks.
+- **Tuned Platformer Feel**: Fixed 60 Hz Matter.js physics stepping with render interpolation, coyote time, jump input buffering, variable jump height, and damped spring squash-and-stretch.
+- **Rich Physics Contraptions**: Momentum slopes, springs, bumpers, pushable crates & pressure-plate gates, moving platforms, crumbling bridges, seesaws, windmills & spiked pendulums, rolling boulders, bomb crates, portals, buoyancy water zones, and wind tunnels.
+- **Complete Presentation & Cross-Device Support**: Storybook intro cutscenes, world map level select, **8 unlockable hand-drawn cosmetics** earned via stars, medal scoring, procedural Web Audio sound effects & biome music, and responsive keyboard + mobile touch controls.
 
-## 关卡一览
+## Levels Overview
 
-| # | 关卡名称 | 主题 | 核心玩法与亮点 |
+| # | Level | Biome | Highlights & Mechanics |
 | :-: | :--- | :--- | :--- |
-| 1 | 绿野弹跳坡 | 草原 | 滚跳、斜坡、弹簧、踩怪与基础机关教学 |
-| 2 | 轻云气球谷 | 草原 | 解锁气球形态、浮空晶翼怪与气流滑翔 |
-| 3 | 凛冬双径谷 | 冰川 | 双路分岔探索、冰面摆锤与炸药密室 |
-| 4 | 铁甲荆棘窟 | 冰川 | 解锁铁球形态、免疫尖刺与空中下砸破砖 |
-| 5 | 幽蓝深海遗迹 | 深海 | 双层水底浮力游泳、深海风车与摆锤 |
-| 6 | 赤焰盘旋塔 | 熔岩 | 纵向爬塔挑战与塔顶中段 Boss 战 |
-| 7 | 月面星环站 | 月面 | 低重力长弧飞跃、传送门与轨道风车 |
-| 8 | 苍穹三翼殿 | 云巅 | 中心大厅结构与三翼门印回溯解谜 |
-| 9 | 星野试炼合集 | 草原 | 三球形态连切试炼 + 冲锋机械方块王 Boss 战 |
-| 10 | 极风风车峡谷 | 云巅 | 联动风车、双跷跷板与炸药破壁 |
-| 11 | 暗影滚石地窟 | 熔岩 | 双段巨型滚石大逃亡与尖刺摆锤阵 |
-| 12 | 星耀王座终章 | 月面 | 全机关综合终极试炼 + 4 血星耀方块皇终局 Boss |
+| 1 | Meadow Bounce Slopes | Meadow | Rolling, slopes, springs, stomping enemies, moving platforms |
+| 2 | Cloud Balloon Valley | Meadow | Unlocks **Balloon** form, aerial winged enemies & updraft gliding |
+| 3 | Twin-Path Glacier | Glacier | Forked routes, icy pendulums & bomb-crate secret chamber |
+| 4 | Iron Thorn Cavern | Glacier | Unlocks **Iron** form, spike immunity & Ground Pound block smashing |
+| 5 | Deep Sea Ruins | Deep Sea | Two-tier underwater buoyancy swimming, windmills & pendulums |
+| 6 | Crimson Spiral Tower | Volcano | Vertical tower climb + mid-game **Tower Boss** battle |
+| 7 | Lunar Ring Station | Moon | Low-gravity long arcs, portals & orbital windmills |
+| 8 | Sky Tri-Wing Temple | Sky | Central hub with three sealed wings & backtracking puzzles |
+| 9 | Starfield Trio Trial | Meadow | Rapid 3-form switching gauntlet + **Charging Mech Cube Boss** |
+| 10 | Gale Windmill Canyon | Sky | Linked windmills, dual seesaws & explosive wall breaches |
+| 11 | Shadow Boulder Crypt | Volcano | Two-stage giant rolling boulder escapes & spiked pendulums |
+| 12 | Starlight Throne Finale | Moon | Ultimate all-mechanics trial + 4-HP **Starlight Cube Emperor Boss** |
 
-## 操作说明
+## Controls
 
-> 移动端访问会自动启用屏幕虚拟触控按键。
+> On mobile / touch devices, on-screen virtual controls activate automatically.
 
-| 按键 | 功能 |
+| Key | Action |
 | :--- | :--- |
-| `A / D` 或 `← / →` | 左右滚动移动 |
-| `Space` / `W` / `↑` | 跳跃（按住时长控制跳高；水中连按划水） |
-| `S` / `↓` | 空中铁球重砸（Ground Pound） |
-| `1` / `2` / `3` | 切换肉球 / 气球 / 铁球形态（解锁后可用） |
-| `Q` / `E` | 上一个 / 下一个已解锁球体形态 |
-| `R` | 快速重置当前关卡 |
-| `P` / `Esc` | 暂停 / 恢复游戏 |
-| `L` | 打开 / 关闭关卡选择菜单 |
-| `M` | 静音 / 取消静音 |
-| `H` | 开关物理调试信息 HUD |
+| `A / D` or `← / →` | Roll left / right |
+| `Space` / `W` / `↑` | Jump (hold for higher arc; tap repeatedly underwater to swim) |
+| `S` / `↓` | Airborne **Ground Pound** (Iron Ball) |
+| `1` / `2` / `3` | Switch to Flesh / Balloon / Iron form (once unlocked) |
+| `Q` / `E` | Cycle previous / next unlocked ball form |
+| `R` | Quick restart current level |
+| `P` / `Esc` | Pause / Resume |
+| `L` | Toggle level selector |
+| `M` | Mute / Unmute audio |
+| `H` | Toggle physics debug HUD |
 
-## 本地运行与开发
+## Local Development
 
-### 环境要求
+### Prerequisites
 
-- **Node.js 18+**（推荐 20+）
+- **Node.js 18+** (20+ recommended)
 
-### 启动与命令
+### Getting Started
 
 ```bash
-# 1. 克隆仓库并进入目录
+# 1. Clone the repository
 git clone https://github.com/Breeze1114/red-ball-platformer.git
 cd red-ball-platformer
 
-# 2. 安装依赖
+# 2. Install dependencies
 npm install
 
-# 3. 启动本地开发服务器（默认 http://127.0.0.1:4173）
+# 3. Start the local dev server (defaults to http://127.0.0.1:4173)
 npm run dev
 ```
 
-其他常用命令：
+### Scripts
 
 ```bash
-# 运行全部核心规则与关卡单元测试
+# Run unit tests for core physics feel, game rules, and level invariants
 npm test
 
-# 对所有 JS/MJS 做语法检查并校验 12 关防软锁约束
+# Syntax-check all JS/MJS files and run anti-softlock validation across all 12 levels
 npm run check
 
-# 构建静态发布产物到 dist/（适配 Vercel / 任意静态托管）
+# Build the static production bundle into dist/ (ready for Vercel or any static host)
 npm run build
 ```
 
-## 项目结构
+## Project Structure
 
 ```text
 .
-├── index.html          # 页面入口、字体声明与 Phaser ESM importmap
-├── server.mjs          # 零依赖本地静态开发服务器
-├── vercel.json         # Vercel 静态构建与缓存头配置
+├── index.html          # Entry page, font declarations, and Phaser ESM importmap
+├── server.mjs          # Zero-dependency local static dev server
+├── vercel.json         # Vercel static build and cache header configuration
 ├── src/
-│   ├── main.js         # Phaser 4 游戏引导与场景注册
-│   ├── config/         # 物理手感与全局调参常量 (tuning.js)
-│   ├── rules/          # 与渲染解耦的纯 JS 规则（球体手感、状态、Boss、奖牌、装扮、12 关数据）
-│   ├── scenes/         # 标题、剧情、大地图、装扮工坊、主玩法与 HUD 场景
-│   ├── gfx/            # 视差背景、地形渲染与程序化贴图生成
-│   ├── audio/          # Web Audio 程序化音效与主题配乐合成器
-│   └── ui/             # 移动端触控与转场动画
+│   ├── main.js         # Phaser 4 bootstrap and scene registration
+│   ├── config/         # Physics feel & global tuning constants (tuning.js)
+│   ├── rules/          # Render-agnostic game logic (ball feel, state, boss, medals, skins, 12 levels)
+│   ├── scenes/         # Title, Story Intro, World Map, Wardrobe, Play, and HUD scenes
+│   ├── gfx/            # Parallax backdrops, merged terrain renderer, and procedural textures
+│   ├── audio/          # Procedural Web Audio SFX and theme music synthesizer
+│   └── ui/             # Mobile touch controls and iris transitions
 ├── assets/
-│   ├── art/            # 压缩优化后的 WebP 场景、精灵与绘本插画
-│   └── fonts/          # 霞鹜文楷 woff2 子集字体及 OFL 协议文件
-├── scripts/            # 静态构建、语法/关卡校验与美术/字体处理脚本
-├── docs/               # 视觉规范文档、资产清单与提示词记录
-└── tests/              # 基于 Node 内置 test runner 的自动化单元测试
+│   ├── art/            # Optimized WebP biome layers, sprites, and illustrations
+│   └── fonts/          # Subsetted LXGW WenKai woff2 fonts + OFL license
+├── scripts/            # Static build, syntax/level validation, and art/font pipeline tools
+├── docs/               # Visual design specs, asset manifest, and art prompts
+└── tests/              # Automated unit tests using Node's built-in test runner
 ```
 
-## 版权与开源协议
+## License & Credits
 
-- **代码协议**：本项目源代码采用 [MIT License](./LICENSE) 开源。
-- **游戏引擎**：基于 [Phaser 4](https://phaser.io/)（MIT License）与 Matter.js 构建。
-- **字体致谢**：UI 中文字体使用 [LXGW WenKai（霞鹜文楷）](https://github.com/lxgw/LxgwWenKai) 的精简子集，遵循 **SIL Open Font License 1.1**，完整许可文本见 [`assets/fonts/OFL.txt`](./assets/fonts/OFL.txt)。
-- **美术资源说明**：`assets/art/` 中的场景背景、精灵与插画由 AI 辅助生成并经由 `scripts/` 中的自动化脚本进行抠图、无缝平铺与 WebP 压缩处理（提示词与规范记录见 `docs/`）。
-- **免责声明**：本项目为个人独立制作与开源学习性质的物理平台跳跃游戏原型，与任何既有商业《Red Ball》系列 IP 无官方关联。
+- **Code License**: Released under the [MIT License](./LICENSE).
+- **Engine**: Built with [Phaser 4](https://phaser.io/) (MIT License) and Matter.js.
+- **Typography**: UI font uses a subset of [LXGW WenKai](https://github.com/lxgw/LxgwWenKai) under the **SIL Open Font License 1.1** (see [`assets/fonts/OFL.txt`](./assets/fonts/OFL.txt)).
+- **Art Assets**: Biome layers, sprites, and illustrations in `assets/art/` were AI-assisted and post-processed via automated cutout, seamless-tiling, and WebP compression scripts in `scripts/` (design specs and prompts are documented in `docs/`).
+- **Disclaimer**: This is an independent open-source physics platformer prototype created for learning and tribute purposes, and is not affiliated with any commercial *Red Ball* franchise.
